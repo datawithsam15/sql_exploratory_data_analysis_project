@@ -29,6 +29,6 @@ Generate meaningful insights to support data-driven decision-making.
 
 ## Dataset
 From our Data Project Project
-
+About  Author
 Samuel Chidiebere Nwokolo is a Data Analyst and Veterinary Doctor passionate about using SQL, Excel,
 and Power BI to transform data into actionable insights.
