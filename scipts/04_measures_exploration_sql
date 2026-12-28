@@ -1,0 +1,26 @@
+--Find the Total Sales
+SELECT
+SUM(sales_amount) AS total_sales
+FROM gold.fact_sales
+
+--Find How Many Items tha Was Sold
+SELECT
+SUM(quantity) AS total_quantity
+FROM gold.fact_sales
+
+--Find the Average Selling Price
+SELECT 
+AVG(price) AS avg_price 
+FROM gold.fact_sales
+
+--Find the Total Number of Orders
+SELECT COUNT (DISTINCT order_number) AS total_orders FROM gold.fact_sales
+
+--Find the Total Number of Product
+SELECT COUNT (product_key) AS total_product FROM gold.dim_products
+
+
+SELECT COUNT (DISTINCT product_key) AS total_product FROM gold.dim_products
+
+--Find the Total Number of Customers that has placed an Orders
+SELECT COUNT (DISTINCT customer_key) AS total_customers FROM gold.fact_sales
