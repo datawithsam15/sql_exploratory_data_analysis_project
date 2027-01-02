@@ -54,8 +54,11 @@ An end-to-end Exploratory Data Analysis (EDA) and interactive Business Intellige
 **Databricks AI/BI Dashboards:** Interactive Counter KPI cards, horizontal bar charts, time-series line charts, donut distribution charts, and global date filtering.
 
 ## Dataset
+
 From our Data Project Project
-About  Author
+
+## About  Author
+
 Samuel Chidiebere Nwokolo is a Data Analyst and Veterinary Doctor passionate about using SQL, Excel,
 and Power BI to transform data into actionable insights.
 
