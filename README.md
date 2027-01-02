@@ -32,7 +32,7 @@ Generate meaningful insights to support data-driven decision-making.
 ## Commercial Revenue & Product Intelligence (Databricks SQL & AI/BI Dashboard)
 
 
-Project Overview
+## Project Overview
 
 An end-to-end Exploratory Data Analysis (EDA) and interactive Business Intelligence dashboard built in Databricks on top of a star schema (fact_sales, dim_customers, and dim_product). The project explores order volume, pricing behavior, product category performance, monthly sales seasonality, and customer spending segments.
 
